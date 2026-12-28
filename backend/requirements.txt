@@ -1,0 +1,12 @@
+# =============================================================================
+# Section 1 — Database Schema & Ingestion Pipeline
+# =============================================================================
+google-genai>=1.10.0
+pgvector>=0.3.6
+psycopg[binary]>=3.2.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+python-dotenv>=1.0.1
+
+# Dependencies for Sections 2 & 5 (FastAPI streaming backend & MCP Server)
+# will be added incrementally as each section is built.
