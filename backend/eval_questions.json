@@ -1,0 +1,184 @@
+[
+  {
+    "id": "q01",
+    "category": "exact_symbol",
+    "question": "How does OAuth2PasswordBearer work in FastAPI?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/security/first-steps/"
+    ],
+    "reference_answer": "OAuth2PasswordBearer is a security class initialized with a relative tokenUrl. It acts as a dependency that checks the Authorization header for a Bearer token, returns the token string, or raises a 401 Unauthorized error if missing."
+  },
+  {
+    "id": "q02",
+    "category": "semantic",
+    "question": "How do dependencies with yield handle cleanup and exceptions after a response?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/"
+    ],
+    "reference_answer": "Code before yield runs before the path operation and yields the dependency value. Code after yield executes after the response is sent (typically in a finally block) to clean up resources like closing database sessions, while exceptions can be caught with try/except."
+  },
+  {
+    "id": "q03",
+    "category": "exact_symbol",
+    "question": "How do I use BackgroundTasks to run work after returning an HTTP response?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/background-tasks/"
+    ],
+    "reference_answer": "Import BackgroundTasks, declare a parameter typed as BackgroundTasks in a path operation or dependency, and call background_tasks.add_task(func, *args, **kwargs) to run the function after the response is returned."
+  },
+  {
+    "id": "q04",
+    "category": "configuration",
+    "question": "How do I configure CORSMiddleware to allow cross-origin requests?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/cors/"
+    ],
+    "reference_answer": "Import CORSMiddleware from fastapi.middleware.cors and register it with app.add_middleware(CORSMiddleware, allow_origins=..., allow_credentials=..., allow_methods=..., allow_headers=...)."
+  },
+  {
+    "id": "q05",
+    "category": "exact_symbol",
+    "question": "What does jsonable_encoder do when converting a Pydantic model?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/encoder/"
+    ],
+    "reference_answer": "jsonable_encoder converts complex Python objects such as Pydantic models and datetime values into JSON-compatible data structures like dicts, lists, and ISO-formatted strings."
+  },
+  {
+    "id": "q06",
+    "category": "workflow",
+    "question": "How do I perform partial updates with HTTP PATCH using exclude_unset?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/body-updates/"
+    ],
+    "reference_answer": "Use a Pydantic model with optional default values, call item.model_dump(exclude_unset=True) (or dict(exclude_unset=True)) to get only fields sent by the client, and merge them onto the stored item with model_copy(update=...)."
+  },
+  {
+    "id": "q07",
+    "category": "exact_symbol",
+    "question": "How do I return an HTTPException with custom headers in FastAPI?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/handling-errors/"
+    ],
+    "reference_answer": "Raise HTTPException with status_code, detail, and the optional headers dict parameter (e.g., headers={'X-Error': '...'}) inside a path operation or dependency."
+  },
+  {
+    "id": "q08",
+    "category": "exact_symbol",
+    "question": "How do I filter out sensitive fields from an API response using response_model?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/response-model/",
+      "https://fastapi.tiangolo.com/tutorial/extra-models/"
+    ],
+    "reference_answer": "Declare separate input and output Pydantic models (e.g., UserIn with password and UserOut without password) and set response_model=UserOut or a return type annotation so FastAPI strips fields not declared in the output model."
+  },
+  {
+    "id": "q09",
+    "category": "semantic",
+    "question": "How can I apply the same dependency to every endpoint in my application?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/dependencies/global-dependencies/"
+    ],
+    "reference_answer": "Pass a list of Depends(...) items to the dependencies parameter when creating the FastAPI app instance: FastAPI(dependencies=[Depends(...)])."
+  },
+  {
+    "id": "q10",
+    "category": "semantic",
+    "question": "How does FastAPI cache sub-dependencies during a single request?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/dependencies/sub-dependencies/"
+    ],
+    "reference_answer": "If a dependency is declared multiple times in the same request dependency graph, FastAPI calls it once and reuses its cached value by default unless use_cache=False is passed to Depends()."
+  },
+  {
+    "id": "q11",
+    "category": "exact_symbol",
+    "question": "How do I accept uploaded files using UploadFile vs bytes in FastAPI?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/request-files/"
+    ],
+    "reference_answer": "Declare a parameter as UploadFile to spool large files to disk after a memory limit, access metadata like filename and content_type, and read asynchronously with await file.read(). Using bytes loads the entire file into memory."
+  },
+  {
+    "id": "q12",
+    "category": "exact_symbol",
+    "question": "How do I write automated tests for FastAPI endpoints with TestClient?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/testing/"
+    ],
+    "reference_answer": "Import TestClient from fastapi.testclient, instantiate client = TestClient(app), and call client.get() / client.post() in pytest functions to assert status codes and JSON responses."
+  },
+  {
+    "id": "q13",
+    "category": "exact_symbol",
+    "question": "How do I validate query parameters with min_length and max_length constraints?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/"
+    ],
+    "reference_answer": "Use Query(min_length=..., max_length=...) inside Annotated[str | None, Query(...)] or as a default parameter value so FastAPI validates incoming query string lengths and documents them in OpenAPI."
+  },
+  {
+    "id": "q14",
+    "category": "configuration",
+    "question": "How do I organize a larger FastAPI project across multiple modules with APIRouter?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/bigger-applications/"
+    ],
+    "reference_answer": "Split route groups into separate modules using APIRouter (with optional prefix, tags, and dependencies), then register them on the main FastAPI app via app.include_router(router)."
+  },
+  {
+    "id": "q15",
+    "category": "exact_symbol",
+    "question": "How do I create custom HTTP middleware to measure request processing time?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/middleware/"
+    ],
+    "reference_answer": "Decorate an async function accepting (request, call_next) with @app.middleware('http'), record time.perf_counter() before and after await call_next(request), add a header like X-Process-Time, and return the response."
+  },
+  {
+    "id": "q16",
+    "category": "workflow",
+    "question": "How does FastAPI implement JWT bearer authentication with OAuth2?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/"
+    ],
+    "reference_answer": "Verify user credentials against hashed passwords (e.g. pwdlib/Argon2), encode a signed JWT containing sub and exp claims via PyJWT, return it as a Bearer access_token, and decode/validate it inside a get_current_user dependency."
+  },
+  {
+    "id": "q17",
+    "category": "exact_symbol",
+    "question": "How do I declare cookie parameters using Cookie in FastAPI?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/cookie-params/",
+      "https://fastapi.tiangolo.com/tutorial/cookie-param-models/"
+    ],
+    "reference_answer": "Import Cookie from fastapi and declare the parameter with Annotated[str | None, Cookie()] = None (or a Pydantic model with Cookie()) so FastAPI extracts values from request cookies."
+  },
+  {
+    "id": "q18",
+    "category": "exact_symbol",
+    "question": "How do I serve static files like images or CSS with StaticFiles?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/static-files/"
+    ],
+    "reference_answer": "Import StaticFiles from fastapi.staticfiles and mount a directory on the app using app.mount('/static', StaticFiles(directory='static'), name='static')."
+  },
+  {
+    "id": "q19",
+    "category": "exact_symbol",
+    "question": "How do I stream Server-Sent Events (SSE) from a FastAPI endpoint?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/server-sent-events/"
+    ],
+    "reference_answer": "Use EventSourceResponse from fastapi.sse (with response_class=EventSourceResponse) and yield items or ServerSentEvent instances from a generator path operation function."
+  },
+  {
+    "id": "q20",
+    "category": "workflow",
+    "question": "How do I convert an existing FastAPI application into an MCP server?",
+    "expected_urls": [
+      "https://fastapi.tiangolo.com/tutorial/mcp/"
+    ],
+    "reference_answer": "The FastAPI tutorial documents exposing FastAPI endpoints and docs as Model Context Protocol (MCP) tools so AI agents can call them directly."
+  }
+]

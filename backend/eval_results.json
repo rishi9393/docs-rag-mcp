@@ -1,0 +1,870 @@
+{
+  "generated_at": "2026-12-28T14:19:52.475836+00:00",
+  "doc_set": "fastapi",
+  "doc_version": "latest",
+  "embedding_model": "gemini-embedding-001",
+  "llm_model": "gemini-3.5-flash-lite",
+  "top_k": 5,
+  "judge_enabled": true,
+  "total_questions": 20,
+  "summary": {
+    "vector": {
+      "hit_rate_at_5": 1.0,
+      "hits": 20,
+      "total": 20,
+      "mrr_at_5": 1.0,
+      "avg_latency_ms": 1811.9,
+      "median_latency_ms": 637.0,
+      "p95_latency_ms": 5855.6,
+      "avg_faithfulness": 1.0,
+      "avg_context_recall": 0.805
+    },
+    "hybrid": {
+      "hit_rate_at_5": 1.0,
+      "hits": 20,
+      "total": 20,
+      "mrr_at_5": 1.0,
+      "avg_latency_ms": 2139.0,
+      "median_latency_ms": 702.2,
+      "p95_latency_ms": 7884.8,
+      "avg_faithfulness": 0.95,
+      "avg_context_recall": 0.805
+    },
+    "delta_hybrid_minus_vector": {
+      "hit_rate_at_5": 0.0,
+      "mrr_at_5": 0.0,
+      "avg_latency_ms": 327.1,
+      "avg_faithfulness": -0.05,
+      "avg_context_recall": 0.0
+    },
+    "wins": {
+      "hybrid": 0,
+      "vector": 0,
+      "tie": 20
+    }
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "category": "exact_symbol",
+      "question": "How does OAuth2PasswordBearer work in FastAPI?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/security/first-steps/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 794.1,
+        "top_cosine": 0.7723,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.8
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 547.5,
+        "top_cosine": 0.7723,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.8
+      }
+    },
+    {
+      "id": "q02",
+      "category": "semantic",
+      "question": "How do dependencies with yield handle cleanup and exceptions after a response?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 537.3,
+        "top_cosine": 0.8077,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 785.6,
+        "top_cosine": 0.8077,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q03",
+      "category": "exact_symbol",
+      "question": "How do I use BackgroundTasks to run work after returning an HTTP response?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/background-tasks/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 512.7,
+        "top_cosine": 0.7704,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 689.0,
+        "top_cosine": 0.7704,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/",
+          "https://fastapi.tiangolo.com/tutorial/background-tasks/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q04",
+      "category": "configuration",
+      "question": "How do I configure CORSMiddleware to allow cross-origin requests?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/cors/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 520.6,
+        "top_cosine": 0.761,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/cors/",
+          "https://fastapi.tiangolo.com/tutorial/cors/",
+          "https://fastapi.tiangolo.com/tutorial/cors/",
+          "https://fastapi.tiangolo.com/tutorial/cors/",
+          "https://fastapi.tiangolo.com/tutorial/cors/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 699.5,
+        "top_cosine": 0.761,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/cors/",
+          "https://fastapi.tiangolo.com/tutorial/cors/",
+          "https://fastapi.tiangolo.com/tutorial/cors/",
+          "https://fastapi.tiangolo.com/tutorial/cors/",
+          "https://fastapi.tiangolo.com/tutorial/cors/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q05",
+      "category": "exact_symbol",
+      "question": "What does jsonable_encoder do when converting a Pydantic model?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/encoder/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 637.9,
+        "top_cosine": 0.788,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/encoder/",
+          "https://fastapi.tiangolo.com/tutorial/encoder/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/extra-models/",
+          "https://fastapi.tiangolo.com/tutorial/body-updates/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 705.0,
+        "top_cosine": 0.788,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/encoder/",
+          "https://fastapi.tiangolo.com/tutorial/encoder/",
+          "https://fastapi.tiangolo.com/tutorial/body-updates/",
+          "https://fastapi.tiangolo.com/tutorial/testing/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q06",
+      "category": "workflow",
+      "question": "How do I perform partial updates with HTTP PATCH using exclude_unset?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/body-updates/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 514.0,
+        "top_cosine": 0.776,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/body-updates/",
+          "https://fastapi.tiangolo.com/tutorial/body-updates/",
+          "https://fastapi.tiangolo.com/tutorial/sql-databases/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/body-updates/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 512.1,
+        "top_cosine": 0.776,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/body-updates/",
+          "https://fastapi.tiangolo.com/tutorial/body-updates/",
+          "https://fastapi.tiangolo.com/tutorial/sql-databases/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/body-updates/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q07",
+      "category": "exact_symbol",
+      "question": "How do I return an HTTPException with custom headers in FastAPI?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/handling-errors/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 541.6,
+        "top_cosine": 0.7315,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 532.9,
+        "top_cosine": 0.7315,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/",
+          "https://fastapi.tiangolo.com/tutorial/handling-errors/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.0
+      }
+    },
+    {
+      "id": "q08",
+      "category": "exact_symbol",
+      "question": "How do I filter out sensitive fields from an API response using response_model?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/response-model/",
+        "https://fastapi.tiangolo.com/tutorial/extra-models/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 603.7,
+        "top_cosine": 0.7589,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 725.5,
+        "top_cosine": 0.7589,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/",
+          "https://fastapi.tiangolo.com/tutorial/response-model/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q09",
+      "category": "semantic",
+      "question": "How can I apply the same dependency to every endpoint in my application?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/dependencies/global-dependencies/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 717.3,
+        "top_cosine": 0.7545,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/dependencies/global-dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-in-path-operation-decorators/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-in-path-operation-decorators/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 534.6,
+        "top_cosine": 0.7545,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/dependencies/global-dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-in-path-operation-decorators/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-in-path-operation-decorators/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.0
+      }
+    },
+    {
+      "id": "q10",
+      "category": "semantic",
+      "question": "How does FastAPI cache sub-dependencies during a single request?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/dependencies/sub-dependencies/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 517.6,
+        "top_cosine": 0.7844,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/dependencies/sub-dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/sub-dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 509.7,
+        "top_cosine": 0.7844,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/dependencies/sub-dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/sub-dependencies/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/",
+          "https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q11",
+      "category": "exact_symbol",
+      "question": "How do I accept uploaded files using UploadFile vs bytes in FastAPI?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/request-files/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 523.3,
+        "top_cosine": 0.7748,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/request-files/",
+          "https://fastapi.tiangolo.com/tutorial/request-files/",
+          "https://fastapi.tiangolo.com/tutorial/request-files/",
+          "https://fastapi.tiangolo.com/tutorial/request-files/",
+          "https://fastapi.tiangolo.com/tutorial/request-files/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 984.5,
+        "top_cosine": 0.7748,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/request-files/",
+          "https://fastapi.tiangolo.com/tutorial/request-files/",
+          "https://fastapi.tiangolo.com/tutorial/request-files/",
+          "https://fastapi.tiangolo.com/tutorial/request-files/",
+          "https://fastapi.tiangolo.com/tutorial/request-files/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q12",
+      "category": "exact_symbol",
+      "question": "How do I write automated tests for FastAPI endpoints with TestClient?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/testing/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 1717.1,
+        "top_cosine": 0.7618,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/testing/",
+          "https://fastapi.tiangolo.com/tutorial/testing/",
+          "https://fastapi.tiangolo.com/tutorial/testing/",
+          "https://fastapi.tiangolo.com/tutorial/testing/",
+          "https://fastapi.tiangolo.com/tutorial/testing/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 2203.2,
+        "top_cosine": 0.7618,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/testing/",
+          "https://fastapi.tiangolo.com/tutorial/testing/",
+          "https://fastapi.tiangolo.com/tutorial/testing/",
+          "https://fastapi.tiangolo.com/tutorial/testing/",
+          "https://fastapi.tiangolo.com/tutorial/testing/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q13",
+      "category": "exact_symbol",
+      "question": "How do I validate query parameters with min_length and max_length constraints?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 5855.6,
+        "top_cosine": 0.7346,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/",
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/",
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/",
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/",
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 6272.5,
+        "top_cosine": 0.7346,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/",
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/",
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/",
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/",
+          "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q14",
+      "category": "configuration",
+      "question": "How do I organize a larger FastAPI project across multiple modules with APIRouter?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/bigger-applications/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 2048.6,
+        "top_cosine": 0.7626,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 4588.6,
+        "top_cosine": 0.7626,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+          "https://fastapi.tiangolo.com/tutorial/bigger-applications/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q15",
+      "category": "exact_symbol",
+      "question": "How do I create custom HTTP middleware to measure request processing time?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/middleware/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 2114.3,
+        "top_cosine": 0.7393,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/middleware/",
+          "https://fastapi.tiangolo.com/tutorial/middleware/",
+          "https://fastapi.tiangolo.com/tutorial/middleware/",
+          "https://fastapi.tiangolo.com/tutorial/middleware/",
+          "https://fastapi.tiangolo.com/tutorial/frontend/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 7884.8,
+        "top_cosine": 0.7393,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/middleware/",
+          "https://fastapi.tiangolo.com/tutorial/middleware/",
+          "https://fastapi.tiangolo.com/tutorial/middleware/",
+          "https://fastapi.tiangolo.com/tutorial/middleware/",
+          "https://fastapi.tiangolo.com/tutorial/frontend/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q16",
+      "category": "workflow",
+      "question": "How does FastAPI implement JWT bearer authentication with OAuth2?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 14685.3,
+        "top_cosine": 0.7431,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.8
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 11601.3,
+        "top_cosine": 0.7431,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+          "https://fastapi.tiangolo.com/tutorial/security/first-steps/",
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/",
+          "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/"
+        ],
+        "faithfulness": 0.0,
+        "context_recall": 0.0
+      }
+    },
+    {
+      "id": "q17",
+      "category": "exact_symbol",
+      "question": "How do I declare cookie parameters using Cookie in FastAPI?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/cookie-params/",
+        "https://fastapi.tiangolo.com/tutorial/cookie-param-models/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 1448.2,
+        "top_cosine": 0.8122,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/cookie-params/",
+          "https://fastapi.tiangolo.com/tutorial/cookie-params/",
+          "https://fastapi.tiangolo.com/tutorial/cookie-param-models/",
+          "https://fastapi.tiangolo.com/tutorial/cookie-param-models/",
+          "https://fastapi.tiangolo.com/tutorial/cookie-param-models/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 697.5,
+        "top_cosine": 0.8122,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/cookie-params/",
+          "https://fastapi.tiangolo.com/tutorial/cookie-param-models/",
+          "https://fastapi.tiangolo.com/tutorial/cookie-param-models/",
+          "https://fastapi.tiangolo.com/tutorial/header-params/",
+          "https://fastapi.tiangolo.com/tutorial/query-param-models/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.5
+      }
+    },
+    {
+      "id": "q18",
+      "category": "exact_symbol",
+      "question": "How do I serve static files like images or CSS with StaticFiles?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/static-files/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 678.9,
+        "top_cosine": 0.7231,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/static-files/",
+          "https://fastapi.tiangolo.com/tutorial/static-files/",
+          "https://fastapi.tiangolo.com/tutorial/static-files/",
+          "https://fastapi.tiangolo.com/tutorial/frontend/",
+          "https://fastapi.tiangolo.com/tutorial/static-files/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.5
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 1017.8,
+        "top_cosine": 0.7231,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/static-files/",
+          "https://fastapi.tiangolo.com/tutorial/static-files/",
+          "https://fastapi.tiangolo.com/tutorial/static-files/",
+          "https://fastapi.tiangolo.com/tutorial/frontend/",
+          "https://fastapi.tiangolo.com/tutorial/static-files/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.8
+      }
+    },
+    {
+      "id": "q19",
+      "category": "exact_symbol",
+      "question": "How do I stream Server-Sent Events (SSE) from a FastAPI endpoint?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/server-sent-events/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 633.9,
+        "top_cosine": 0.7824,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+          "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+          "https://fastapi.tiangolo.com/tutorial/stream-json-lines/",
+          "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+          "https://fastapi.tiangolo.com/tutorial/server-sent-events/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 679.9,
+        "top_cosine": 0.7824,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+          "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+          "https://fastapi.tiangolo.com/tutorial/stream-json-lines/",
+          "https://fastapi.tiangolo.com/tutorial/server-sent-events/",
+          "https://fastapi.tiangolo.com/tutorial/server-sent-events/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "id": "q20",
+      "category": "workflow",
+      "question": "How do I convert an existing FastAPI application into an MCP server?",
+      "expected_urls": [
+        "https://fastapi.tiangolo.com/tutorial/mcp/"
+      ],
+      "winner": "tie",
+      "vector": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 636.2,
+        "top_cosine": 0.8445,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "https://fastapi.tiangolo.com/tutorial/mcp/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 0.0
+      },
+      "hybrid": {
+        "hit": true,
+        "rank": 1,
+        "rr": 1.0,
+        "latency_ms": 608.0,
+        "top_cosine": 0.8445,
+        "top_urls": [
+          "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "https://fastapi.tiangolo.com/tutorial/mcp/"
+        ],
+        "faithfulness": 1.0,
+        "context_recall": 1.0
+      }
+    }
+  ]
+}

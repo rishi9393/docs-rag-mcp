@@ -1,6 +1,7 @@
 import type {
   ChatHistoryItem,
   DoneEventPayload,
+  EvalResults,
   HealthResponse,
   RetrievalMode,
   SourcesEventPayload,
@@ -42,6 +43,21 @@ export async function fetchSources(): Promise<SourcesResponse> {
     throw new Error(`Could not load indexed sources (${res.status})`);
   }
   return (await res.json()) as SourcesResponse;
+}
+
+export async function fetchEvals(): Promise<EvalResults> {
+  const res = await fetch(`${API_BASE}/api/evals`, { cache: "no-store" });
+  if (!res.ok) {
+    let detail = `Could not load evaluation results (${res.status}).`;
+    try {
+      const json = (await res.json()) as { detail?: string };
+      if (json.detail) detail = json.detail;
+    } catch {
+      // Ignore non-JSON body
+    }
+    throw new Error(detail);
+  }
+  return (await res.json()) as EvalResults;
 }
 
 /**
